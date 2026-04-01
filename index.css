@@ -1,0 +1,19 @@
+/* index.css */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  /* Substitua pelo link da imagem ou caminho local */
+  background-image: url('https://googleusercontent.com/image_generation_content/0');
+  background-size: 400px; /* Ajusta o tamanho do padrão das patinhas */
+  background-repeat: repeat;
+  background-attachment: fixed; /* O fundo fica parado enquanto você rola */
+  background-color: #fff4e6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+#root {
+  width: 100%;
+}
